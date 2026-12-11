@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo-area">
+      <img src="media/logonew.png" alt="Логотип" class="logo-img" width="50" height="50">
+      <h1 class="site-title">Собор Александра Невского</h1>
+    </div>
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+    <label for="menu-toggle" class="burger" aria-label="Открыть меню">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <nav>
+      <a href="index.html">Главная</a>
+      <a href="Galery_page2.html" class="active">Галерея</a>
+      <a href="history_page3.html">История</a>
+    </nav>
+  </header>
+  <main class="gallery-page">
+    <section class="media-section">
+      <div class="video-wrapper">
+        <video id="cathedral-video" controls poster="media/prewiew.png">
+          <source src="media/render.mp4" type="video/mp4">
+          Ваш браузер не поддерживает видео.
+        </video>
+      </div>
+
+      <div class="video-controls">
+        <button id="play-btn" class="control-btn">▶ Играть</button>
+      </div>
+
+      <div class="audio-block">
+        <audio id="cathedral-audio" controls>
+          <source src="media/Let_it_snow.aac" type="audio/mpeg">
+          Ваш браузер не поддерживает аудио.
+        </audio>
+      </div>
+    </section>
+
+  
+    <section class="gallery-section">
+      <h2 class="section-title">Галерея</h2>
+    
+      <div class="slider-container">
+        <button class="slider-btn prev-btn" id="prev-btn">‹</button>
+        
+        <div class="slider-wrapper">
+          <div class="slider-track" id="slider-track">
+            
+          </div>
+        </div>
+        
+        <button class="slider-btn next-btn" id="next-btn">›</button>
+      </div>
+
+      <div class="slider-dots" id="slider-dots">
+        
+      </div>
+    </section>
+
+  
+    <div class="lightbox" id="lightbox">
+      <span class="lightbox-close">&times;</span>
+      <img class="lightbox-img" id="lightbox-img" src="" alt="">
+    </div>
+
+  </main>
+  <footer class="footer">
+    Еркина Варвара, 26-ИСТ-1-2, 2026
+  </footer>
+
+  <script src="script_gallery.js"></script>
+</body>
+</html>
