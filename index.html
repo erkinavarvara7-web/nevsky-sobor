@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Собор Александра Невского</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="media/logonew.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Собор Александра Невского">
+  <meta property="og:title" content="Собор Александра Невского">
+  <meta property="og:description" content="История, архитектура и галерея кафедрального собора">
+  <meta property="og:image" content="https://erkinavarvara7-web.github.io/nevsky-sobor/media/sobor_fon.jpg">
+  <meta property="og:url" content="https://erkinavarvara7-web.github.io/nevsky-sobor/index.html">
+</head>
+<body>
+    <header>
+        <div class="logo-area">
+            <img src="media/logonew.png" alt="Логотип" class="logo-img" width="50" height="50">
+            <h1 class="site-title">Собор Александра Невского</h1>
+        </div>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+        <label for="menu-toggle" class="burger" aria-label="Открыть меню">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <nav>
+            <a href="index.html" class="active">Главная</a>
+            <a href="Galery_page2.html">Галерея</a>
+            <a href="history_page3.html">История</a>
+        </nav>
+    </header>
+
+  <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Кафедральный собор</h1>
+                <p class="subtitle">во имя Святого благоверного</p>
+                <p class="name">Александра Невского</p>
+            </div>
+        </section>
+
+        <section class="content">
+            <div class="info-block">
+                <h2>Информация о соборе</h2>
+            
+    
+                <div class="info-grid">
+                    <div class="info-item">
+                        <h3>Дата постройки</h3>
+                        <p>1868–1881 годы</p>
+                    </div>
+            
+                    <div class="info-item">
+                        <h3>Адрес</h3>
+                        <p>Нижний Новгород, ул. Стрелка, 3а</p>
+                    </div>
+            
+                    <div class="info-item">
+                        <h3>Высота</h3>
+                        <p>87 метров</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Построен на плотах</h3>
+                        <p>Собор стоит на деревянных сваях, потому что Стрелка каждую весну уходила под воду</p>
+                    </div>
+                
+
+                    <div class="info-item">
+                        <h3>Архитектор</h3>
+                        <p>Лев Даль — сын автора «Толкового словаря» Владимира Даля</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Построен на пожертвования</h3>
+                        <p>Собор возведён на средства нижегородских купцов и меценатов</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <div class="map-section">
+            <h2>Как нас найти</h2>
+            <div class="map-wrapper">
+                <iframe
+                src="https://maps.google.com/maps?q=56.3336,43.9711&t=&z=17&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="450"
+                frameborder="0"
+                style="border: 0;"
+                allowfullscreen=""
+                loading="lazy">
+                </iframe>
+            </div>
+            <p class="map-link">
+                <a href="https://www.google.com/maps/search/?api=1&query=56.3275,43.9965" target="_blank">
+                Открыть в Google Maps
+                </a>
+            </p>
+             <div class="geo-block">
+                <button type="button" class="submit-btn" onclick="showMyDistance()">
+                📍 Узнать расстояние от меня до собора
+                </button>
+                <p id="geo-result"></p>
+            </div>
+        </div>
+
+        <div class="form-block">
+            <h2>Запись на экскурсию</h2>
+            <form id="excursion-form">
+                <div class="form-group">
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" name="name" placeholder="Как к вам обращаться" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+                </div>
+                <div class="form-group">
+                    <label for="people">Количество человек</label>
+                    <input type="number" id="people" name="people" min="1" max="30" placeholder="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="date">Желаемая дата</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                <button type="submit" class="submit-btn">Записаться</button>
+                <p id="form-message" class="form-message"></p>
+            </form>
+        </div>
+    
+    </main>
+  
+    <footer class="footer">
+        Еркина Варвара, 26-ИСТ-1-2, 2026
+    </footer>
+    <script src="script_main.js"></script>
+</body>
+</html>
